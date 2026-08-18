@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import { transactionRoutes } from './routes/transaction.routes.js';
+import { transactionRoutes } from './modules/transactions/transaction.routes.js';
 
 export const app = express();
 

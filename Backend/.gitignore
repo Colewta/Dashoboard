@@ -25,3 +25,4 @@ Backend/.env
 Thumbs.db
 .vscode/
 .idea/
+/src/generated/prisma
